@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Creator Crew for LinkedIn: Your AI content team for LinkedIn.">
+<style>
+
+  svg { --bg:#ffffff; --panel:#f6f7fb; --ink:#171923; --muted:#5f6577; --line:#dfe2ea; --soft:#eef0f6; }
+  @media (prefers-color-scheme: dark) {
+    svg { --bg:#0d1117; --panel:#161b22; --ink:#e6edf3; --muted:#9aa3b2; --line:#30363d; --soft:#1c222b; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+.orb{animation:float 9s ease-in-out infinite} .orb2{animation:float 11s ease-in-out infinite reverse}@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-14px)}}.blink{animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+</style><defs>
+<linearGradient id="hg" x1="0" y1="0" x2="100%" y2="100%"><stop offset="0.00" stop-color="#0a66c2"/><stop offset="0.50" stop-color="#2f8cff"/><stop offset="1.00" stop-color="#00a0dc"/></linearGradient>
+<linearGradient id="hgt" x1="0" y1="0" x2="100%" y2="0"><stop offset="0.00" stop-color="#0a66c2"/><stop offset="0.50" stop-color="#2f8cff"/><stop offset="1.00" stop-color="#00a0dc"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect x="0" y="0" width="1280" height="440" rx="26"/></clipPath>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter></defs>
+<g clip-path="url(#card)">
+<rect width="1280" height="440" fill="#0c0d14"/>
+<g filter="url(#blur)">
+<circle class="orb" cx="1000" cy="70" r="200" fill="#0a66c2" opacity=".55"/>
+<circle class="orb2" cx="1190" cy="380" r="190" fill="#00a0dc" opacity=".6"/>
+<circle class="orb" cx="720" cy="440" r="160" fill="#2f8cff" opacity=".4"/>
+</g>
+<rect x="64" y="58" width="326" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="80" y="70.5" width="18" height="12.24" rx="2.16" fill="none" stroke="url(#hgt)" stroke-width="1.6199999999999999"/><path d="M85.94,70.5 v-2.16 h6.12 v2.16" fill="none" stroke="url(#hgt)" stroke-width="1.6199999999999999"/><line x1="80" y1="75.9" x2="98" y2="75.9" stroke="url(#hgt)" stroke-width="1.2600000000000002"/>
+<text x="108" y="81" font-size="13" font-weight="700" fill="#e8e9f2" letter-spacing="1.6">CLAUDE SKILLS  ·  FREE  ·  ANY LANGUAGE</text>
+<text x="62" y="170" font-size="76" font-weight="850" fill="#ffffff" letter-spacing="-2">Creator Crew</text>
+<text x="66" y="222" font-size="40" font-weight="750" fill="url(#hgt)">for LinkedIn</text>
+<text x="66" y="270" font-size="21" fill="#d9dbe6">Your AI content team for LinkedIn.</text>
+<text x="66" y="302" font-size="16" fill="#a7abbd">Plans the week. Writes posts whose first line survives the cut.</text>
+<text x="66" y="326" font-size="16" fill="#a7abbd">Checks every word. You just post.</text>
+<text x="66" y="388" font-size="34" font-weight="800" fill="#ffffff">11</text>
+<text x="66" y="410" font-size="13" fill="#a7abbd">skills</text>
+<text x="216" y="388" font-size="34" font-weight="800" fill="#ffffff">17</text>
+<text x="216" y="410" font-size="13" fill="#a7abbd">built-in tools</text>
+<text x="366" y="388" font-size="34" font-weight="800" fill="#ffffff">0</text>
+<text x="366" y="410" font-size="13" fill="#a7abbd">API keys</text>
+<rect x="800" y="70" width="410" height="300" rx="20" fill="#ffffff"/>
+<circle cx="840" cy="112" r="18" fill="url(#hg)"/>
+<rect x="868" y="100" width="120" height="10" rx="5" fill="#1d2230"/>
+<rect x="868" y="118" width="80" height="8" rx="4" fill="#c9cdd8"/>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.0600;0.1000;0.97;1"/><text x="824" y="168" font-size="16" font-weight="700" fill="#1d2230">Nobody warns you that client 1</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.1300;0.1700;0.97;1"/><text x="824" y="194" font-size="16" font-weight="700" fill="#1d2230">sets your price for the next 10.</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.2700;0.3100;0.97;1"/><text x="824" y="246" font-size="16" font-weight="500" fill="#1d2230">I charged $400 for my first project.</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.3400;0.3800;0.97;1"/><text x="824" y="272" font-size="15" fill="#6b7180">...see more</text><line x1="824" y1="284" x2="1186" y2="284" stroke="#0a66c2" stroke-width="2" stroke-dasharray="6 5"/><text x="1186" y="302" font-size="11" font-weight="700" fill="#0a66c2" text-anchor="end">what shows before the cut</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.4800;0.5200;0.97;1"/><rect x="824" y="316" width="170" height="36" rx="10" fill="#0a66c2"/><text x="840" y="340" font-size="14" font-weight="800" fill="#fff">88 STRONG opener</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.6000;0.6400;0.97;1"/><rect x="1010" y="316" width="150" height="36" rx="10" fill="#22c55e"/><text x="1026" y="340" font-size="14" font-weight="800" fill="#05230f">✓ preview ok</text></g>
+</g></svg>
