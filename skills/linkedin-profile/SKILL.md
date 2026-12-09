@@ -15,8 +15,8 @@ description: >-
 **You get:** a score out of 100 with the reason for every point lost, then
 new copy for the sections that matter most, in the order to fix them.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). Rubric: `rubric.json` in this folder.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). Rubric: `rubric.json` in this folder.
 
 ## 1. Load the creator
 

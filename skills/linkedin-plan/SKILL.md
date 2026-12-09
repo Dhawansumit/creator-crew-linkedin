@@ -16,8 +16,8 @@ description: >-
 `hours_per_week`, written into `~/.claude/creator/plan.md`, turned into
 `plan.ics` for their calendar, plus about ten people to engage with and when.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one).
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found).
 
 ## 1. Load the creator
 

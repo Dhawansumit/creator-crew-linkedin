@@ -105,6 +105,17 @@ Every draft goes through **polish** and **check** before you see it:
 <tr><td width="33%" valign="top"><h3>📥 Inbox sorted for you</h3>Leads first, automated sequences spotted, replies drafted.</td><td width="33%" valign="top"><h3>📈 Learns from your numbers</h3>Compares each post with your own median, not others' fame.</td><td width="33%" valign="top"><h3>🌍 Any language</h3>Write in yours, or switch per post: "this one in German".</td></tr>
 </table>
 
+## 🖥️ Where it works
+
+| Where | Works? |
+|---|---|
+| **Claude Code** in the terminal, the Claude desktop app (Code tab), VS Code or JetBrains, on **Windows, Mac or Linux** | ✅ Everything, including your saved profile |
+| **Claude Code on the web** (claude.ai/code) | ⚠️ Add the plugin from your claude.ai plugin settings. Writing and checks work; your profile is not kept on your computer |
+| **Claude chat** in the browser or desktop app (upload skills as a ZIP) | ⚠️ Writing and checks work; your profile is not remembered between chats |
+| **Phone apps** | ❌ Not supported for setup |
+
+<sub>Windows: Claude Code runs natively; installing Git for Windows is recommended. Python 3.8+ is needed for the built-in checks.</sub>
+
 ## 🔒 Your data stays yours
 
 Everything the crew remembers lives in `~/.claude/creator/` on **your** machine: your profile, what you approved,
@@ -146,7 +157,7 @@ Yes. They are plain JSON files in `skills/crew/data/`. You can also add your own
 
 ## 🛠️ Under the hood
 
-The skills call `crew.py`, one toolkit with 17 commands on plain Python. Run `python3 skills/crew/bin/crew.py -h`
+The skills call `crew.py`, one toolkit with 18 commands on plain Python. Run `python3 skills/crew/bin/crew.py -h`
 to see them, and `python3 -m unittest discover tests` to run the test suite.
 
 ## 📺 Tutorials

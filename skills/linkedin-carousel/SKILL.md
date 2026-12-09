@@ -14,8 +14,8 @@ description: >-
 **You get:** a `slides.pdf` you can upload as a LinkedIn document post, built
 from copy you approved slide by slide, and a short post to sit above it.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one).
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found).
 
 ## 1. Load the creator
 

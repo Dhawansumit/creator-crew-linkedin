@@ -15,8 +15,8 @@ description: >-
 alternatives, reads easily on a phone, ends with a single clear ask, and has
 been checked for the "see more" cut before anyone sees it.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one).
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found).
 
 ## 1. Load the creator
 
