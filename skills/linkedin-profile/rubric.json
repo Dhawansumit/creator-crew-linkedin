@@ -1,0 +1,111 @@
+{
+  "name": "Creator Crew LinkedIn profile rubric",
+  "max_score": 100,
+  "how_to_score": "Give each criterion full, half or zero points using the three descriptions. Round half points down. Score only what you can see or what the user told you; if you cannot see a section, mark it 'not seen' and score it zero, then say so.",
+  "criteria": [
+    {
+      "key": "headline_promise",
+      "label": "Headline",
+      "points": 14,
+      "full": "Says who they help and the outcome, in plain words a stranger understands, with a concrete detail (a number, a niche, a method). A job title alone is not enough.",
+      "half": "Names the field or audience but not the result, or buries it behind a title and company.",
+      "zero": "Only a job title, a list of buzzwords, or empty."
+    },
+    {
+      "key": "about_opening",
+      "label": "About: first lines",
+      "points": 10,
+      "full": "The lines visible before 'see more' speak to the reader's situation and give a reason to keep reading.",
+      "half": "Starts with background or credentials, gets to the reader later.",
+      "zero": "Missing, written in the third person, or opens with a generic mission statement."
+    },
+    {
+      "key": "about_body",
+      "label": "About: body and next step",
+      "points": 8,
+      "full": "Short paragraphs, real proof from the user, what they offer, and one clear next step (message, link, newsletter).",
+      "half": "Has proof or an offer but no next step, or is one long block.",
+      "zero": "No proof, no offer, no next step."
+    },
+    {
+      "key": "featured_shelf",
+      "label": "Featured section",
+      "points": 10,
+      "full": "Two or three items that move a visitor forward: a best post, a lead magnet or booking page, a case study, ordered by importance.",
+      "half": "One useful item, or several old items with no clear order.",
+      "zero": "Empty or not set up."
+    },
+    {
+      "key": "banner_message",
+      "label": "Banner image",
+      "points": 7,
+      "full": "Custom image that repeats the promise or shows the work, readable on mobile, nothing important hidden behind the photo.",
+      "half": "Custom but decorative only, or text covered by the photo on mobile.",
+      "zero": "Default background."
+    },
+    {
+      "key": "photo_trust",
+      "label": "Profile photo",
+      "points": 7,
+      "full": "Recent, face clearly visible and filling most of the frame, good light, plain background.",
+      "half": "Face visible but small, dark, cropped from a group or clearly old.",
+      "zero": "No photo, a logo, or the face cannot be seen."
+    },
+    {
+      "key": "experience_outcomes",
+      "label": "Experience",
+      "points": 10,
+      "full": "Current role describes what they do for whom, with results the user can back up; older roles are short.",
+      "half": "Roles listed with duties but no outcomes.",
+      "zero": "Titles only, gaps with no context, or the current role is missing."
+    },
+    {
+      "key": "skills_alignment",
+      "label": "Skills",
+      "points": 5,
+      "full": "Top skills match the headline and what they want to be hired or followed for.",
+      "half": "Relevant skills present but not in the top spots.",
+      "zero": "Few skills, or the top ones are unrelated to their current focus."
+    },
+    {
+      "key": "vanity_url",
+      "label": "Custom profile URL",
+      "points": 4,
+      "full": "Clean custom URL with their name or brand.",
+      "half": "Custom but awkward (extra numbers, an old brand).",
+      "zero": "The default URL with a string of numbers."
+    },
+    {
+      "key": "follow_setup",
+      "label": "Follow button and topics",
+      "points": 6,
+      "full": "Visitors see Follow as the main button where LinkedIn offers that option, and the topics or hashtags shown match the niche.",
+      "half": "Follow available but topics missing or off-niche.",
+      "zero": "Only Connect is offered and no topics are shown."
+    },
+    {
+      "key": "recent_activity",
+      "label": "Activity",
+      "points": 10,
+      "full": "Posted at least weekly over the last month, on the niche, plus thoughtful comments on others' posts.",
+      "half": "Some posts in the last month, or mostly reposts and likes.",
+      "zero": "Nothing in the last month."
+    },
+    {
+      "key": "social_proof",
+      "label": "Recommendations and proof",
+      "points": 5,
+      "full": "Two or more recent recommendations from clients or colleagues that mention a specific result.",
+      "half": "One recommendation, or several that are vague or old.",
+      "zero": "None."
+    },
+    {
+      "key": "contact_path",
+      "label": "Contact path",
+      "points": 4,
+      "full": "Contact info or a link shows exactly how to work with them, and it matches the About and Featured sections.",
+      "half": "A link exists but goes somewhere generic.",
+      "zero": "No way to contact them other than a connection request."
+    }
+  ]
+}
